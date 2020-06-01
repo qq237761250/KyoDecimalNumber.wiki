@@ -43,3 +43,5 @@ let fromInt32 = int32.decimalNumber()
 let int64: Int64 = 32
 let fromInt64 = int64.decimalNumber()
 ```
+
+### Custom Operator
