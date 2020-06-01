@@ -45,6 +45,7 @@ let fromInt64 = int64.decimalNumber()
 ```
 
 ### Custom Operator
+You can use common operators on NSDecimalNumber just like value types
 
 ```swift
 var decimalNumber: NSDecimalNumber = 23.2.decimalNumber() + "15.2".decimalNumber()  //38.4
