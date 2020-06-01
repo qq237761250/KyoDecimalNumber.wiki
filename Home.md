@@ -45,3 +45,15 @@ let fromInt64 = int64.decimalNumber()
 ```
 
 ### Custom Operator
+
+```swift
+var decimalNumber: NSDecimalNumber = 23.2.decimalNumber() + "15.2".decimalNumber()  //38.4
+decimalNumber = nil - 15.23.decimalNumber() //-15.23
+decimalNumber = decimalNumber * 2.1 //-31.983
+decimalNumber = decimalNumber / "2".decimalNumber() //-15.9915
+print("12".decimalNumber() >= 12) //true
+print(11.decimalNumber() > 12)  //false
+print(12.decimalNumber() == "12.00".decimalNumber()) //true
+print(true.decimalNumber() <= "0".decimalNumber()) //false
+print(100.01.decimalNumber() < 100.02) //true
+```
