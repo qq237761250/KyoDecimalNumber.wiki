@@ -13,3 +13,6 @@ You can provide the reserved number of decimal places and specify whether the da
     strPrice = price.roundUp(fractionNum: 1)    //String -> 15.5
     let string = price.roundUp(type: String.self)   //String -> 15.54
     let decimalNumber = price.roundUp(type: NSDecimalNumber.self)   //NSDecimalNumber -> 15.54
+
+### Conversion
+Currently supports `NSNumber` `String` `Float` `Double` `Bool` `Int` `UInt` `Int8` `Int16` `Int32` `Int64`  conversion to string
