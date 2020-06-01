@@ -62,3 +62,25 @@ print(100.01.decimalNumber() < 100.02) //true
 # Installation
 ### CocoaPods
 [CocoaPods](https://cocoapods.org/) is a dependency manager for Cocoa projects. You can install it with the following command:
+
+```
+$ gem install cocoapods
+```
+
+To integrate KyoDecimalNumber into your Xcode project using CocoaPods, specify it to a target in your Podfile:
+
+```shell
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '11.0'
+use_frameworks!
+
+target '<Your Target Name>' do
+  # your other pod
+  # ...
+  pod 'KyoDecimalNumber', '~> 0.0.4'
+end
+```
+
+### Manually
+if you prefer not to use the aforementioned dependency managers, you can integrate KyoDecimalNumber into your project manually. 
+* Clone or download  KyoDecimalNumber to your computer.
