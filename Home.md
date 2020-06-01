@@ -18,3 +18,28 @@ let decimalNumber = price.roundUp(type: NSDecimalNumber.self)  //NSDecimalNumber
 
 ### Conversion
 Currently supports `NSNumber` `String` `Float` `Double` `Bool` `Int` `UInt` `Int8` `Int16` `Int32` `Int64`  conversion to NSDecimalNumber.
+
+```swift
+let number: NSNumber = NSNumber(value: 32)
+let fromNumber = number.decimalNumber()
+let string: String = "32"
+let fromString = string.decimalNumber()
+let float: Float = 32.22
+let fromFloat = float.decimalNumber()
+let double: Double = 32.22
+let fromDouble = double.decimalNumber()
+let bool: Bool = true
+let fromBool = bool.decimalNumber()
+let int: Int = 32
+let fromInt = int.decimalNumber()
+let uint: UInt = 32
+let fromUInt = uint.decimalNumber()
+let int8: Int8 = 32
+let fromInt8 = int8.decimalNumber()
+let int16: Int16 = 32
+let fromInt16 = int16.decimalNumber()
+let int32: Int32 = 32
+let fromInt32 = int32.decimalNumber()
+let int64: Int64 = 32
+let fromInt64 = int64.decimalNumber()
+```
