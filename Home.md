@@ -58,3 +58,7 @@ print(12.decimalNumber() == "12.00".decimalNumber()) //true
 print(true.decimalNumber() <= "0".decimalNumber()) //false
 print(100.01.decimalNumber() < 100.02) //true
 ```
+
+# Installation
+### CocoaPods
+[CocoaPods](https://cocoapods.org/) is a dependency manager for Cocoa projects. You can install it with the following command:
